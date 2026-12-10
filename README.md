@@ -1,15 +1,6 @@
-## Core Engineering Competencies
-
-| Domain | Competencies |
-|---|---|
-| Artificial Intelligence | LLM Integration, AI Agents, Intelligent Automation |
-| Machine Learning | Neural Networks, Statistical Modelling, Model Evaluation |
-| Mathematics | Mathematical Modelling, Optimisation, Probability Theory |
-| Software Architecture | Microservices, Event-Driven Systems, Distributed Architecture |
-| Data Engineering | ETL, Data Pipelines, Data Analysis |
-| Software Engineering | API Design, Automated Testing, CI/CD |
-| Game Engineering | Physics Simulation, Gameplay Systems, Interactive Applications |
-| Research & Development | Experimental Design, Hypothesis Testing, Algorithm Development |
+<p align="center">
+  <img src="./banner-git.png" width="100%" alt="Stanislav Nefedov — AI Systems & Software Engineer" />
+</p>
 
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://fi.linkedin.com/in/stanislav-nefedov/en)
