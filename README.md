@@ -1,8 +1,16 @@
-# Hi, I'm Stanislav Nefedov
+## Core Engineering Competencies
 
-### AI Systems & Software Engineer | Independent Researcher
+| Domain | Competencies |
+|---|---|
+| Artificial Intelligence | LLM Integration, AI Agents, Intelligent Automation |
+| Machine Learning | Neural Networks, Statistical Modelling, Model Evaluation |
+| Mathematics | Mathematical Modelling, Optimisation, Probability Theory |
+| Software Architecture | Microservices, Event-Driven Systems, Distributed Architecture |
+| Data Engineering | ETL, Data Pipelines, Data Analysis |
+| Software Engineering | API Design, Automated Testing, CI/CD |
+| Game Engineering | Physics Simulation, Gameplay Systems, Interactive Applications |
+| Research & Development | Experimental Design, Hypothesis Testing, Algorithm Development |
 
-**Turning scientific ideas into intelligent systems.**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://fi.linkedin.com/in/stanislav-nefedov/en)
 [![Location](https://img.shields.io/badge/Location-Finland-003580?style=for-the-badge)](https://github.com/McWest90)
@@ -28,27 +36,27 @@ AI-powered decision systems, and reliable software architectures.
 
 ### ADAutopilot — Intelligent Advertising Automation
 
+**Founder, Software Engineer & Independent Researcher**
+
 An AI-powered advertising automation platform combining conversational
-AI, automated campaign management, and proprietary mathematical
-performance assessment under incomplete conversion data.
+AI, automated campaign management, and a proprietary mathematical
+framework for performance assessment under incomplete conversion data.
 
-**Q3 2026 pilot results:**
+**Core engineering areas:**
 
-| Metric | Result |
-|---|---:|
-| Advertising campaigns | 13 |
-| Advertising accounts | 3 |
-| Impressions | 46,814 |
-| Total clicks | 694 |
-| Link clicks | 519 |
-| Advertising spend | €206.77 |
-| Automated software tests | 232 |
+- Agentic AI & LLM-based automation
+- Proprietary mathematical modelling
+- Intelligent decision-making under uncertainty
+- Advertising API integration & data processing
+- Automated campaign management
+- Software reliability & automated testing
 
-The pilot was observational and did not include a control group.
-Verified business conversion and revenue data are not yet available.
+The platform has undergone real-world pilot testing.
+Research methodology, architecture, experimental results,
+and selected pilot data are publicly available.
 
-- [Research repository](https://github.com/McWest90/ADAutopilot-Research)
-- [Project website](https://mcwest90.github.io/ADAutopilot-Research/)
+[![Project Website](https://img.shields.io/badge/Project_Website-0969DA?style=for-the-badge&logo=googlechrome&logoColor=white)](https://mcwest90.github.io/ADAutopilot-Research/)
+[![Research Repository](https://img.shields.io/badge/Research_Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/McWest90/ADAutopilot-Research)
 
 Commercial source code and proprietary algorithms remain private.
 
