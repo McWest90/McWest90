@@ -8,9 +8,6 @@
 
 ## About Me
 
-I am a software engineer focused on applied artificial intelligence,
-machine learning, mathematical modelling, and intelligent systems.
-
 My work combines software engineering with independent research,
 transforming scientific concepts into practical technological solutions.
 
@@ -20,7 +17,6 @@ AI-powered decision systems, and reliable software architectures.
 - Founder and developer of ADAutopilot
 - Independent AI/ML research and development
 - 3+ years of software development experience
-- Currently continuing my professional education at Taitotalo, Finland
 - Open to AI/ML, data engineering and software engineering opportunities
 
 ## Featured Projects
